@@ -1,4 +1,4 @@
-from utime import sleep
+from time import sleep
 from machine import ADC, Pin, I2C
 from pico_i2c_lcd import I2cLcd
 

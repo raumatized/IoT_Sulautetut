@@ -1,4 +1,4 @@
-import utime
+import time
 import gc
 
 from lcd_api import LcdApi
